@@ -281,6 +281,12 @@
   .menu-card .g-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);cursor:pointer;transition:background .2s;border:1px solid rgba(0,0,0,.15)}
   .menu-card .g-dot.active{background:#fff}
 
+  /* Receta desplegable */
+  .menu-card .recipe-btn{align-self:flex-start;margin-top:10px;background:none;border:1.5px solid var(--granate-suave);color:var(--granate);font:800 .78rem 'Nunito Sans',sans-serif;padding:6px 13px;border-radius:30px;cursor:pointer;transition:background .2s,color .2s}
+  .menu-card .recipe-btn:hover,.menu-card .recipe-btn[aria-expanded="true"]{background:var(--granate-suave);color:#fff}
+  .menu-card .recipe-txt{margin-top:10px;padding:10px 12px;background:rgba(157,59,70,.07);border-radius:10px;font-size:.88rem;line-height:1.5;color:var(--tinta-suave)}
+  .menu-card .recipe-txt[hidden]{display:none}
+
   /* Encabezado de subcategoría */
   .subcat{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,24px);margin:clamp(30px,5vw,56px) 0 clamp(20px,3vw,32px)}
   .subcat:first-of-type{margin-top:0}
@@ -683,6 +689,18 @@
         <div class="mc-media placeholder"></div>
         <div class="mc-body"><h4>Cocido</h4></div>
       </div>
+      <div class="menu-card">
+        <div class="mc-media gallery" data-gallery><span class="fav-star">★</span><img class="g-img active" src="assets/sopa-cebolla.jpg" alt="Sopa de cebolla gratinada"><img class="g-img" src="assets/sopa-cebolla2.jpg" alt="Sopa de cebolla en plato"><button class="g-arrow g-prev" type="button" aria-label="Anterior">‹</button><button class="g-arrow g-next" type="button" aria-label="Siguiente">›</button><div class="g-dots"><span class="g-dot active"></span><span class="g-dot"></span></div></div>
+        <div class="mc-body"><h4>Sopa de cebolla</h4><p>Gratinada.</p></div>
+      </div>
+      <div class="menu-card">
+        <div class="mc-media"><img src="assets/pato.jpg" alt="Pato con reducción de frutos rojos"></div>
+        <div class="mc-body"><h4>Pato</h4><p>Con reducción de frutos rojos.</p></div>
+      </div>
+      <div class="menu-card">
+        <div class="mc-media"><img src="assets/boniato-combinado.jpg" alt="Boniato combinado"></div>
+        <div class="mc-body"><h4>Boniato combinado</h4></div>
+      </div>
     </div>
 
     <!-- ===== NUESTRAS PEQUEÑAS ===== -->
@@ -824,11 +842,23 @@
         <div class="mc-media"><img src="assets/cocas-guisantes.jpg" alt="Cocas de guisantes y pisto"></div>
         <div class="mc-body"><h4>Cocas</h4><p>De guisantes, pisto…</p></div>
       </div>
+      <div class="menu-card">
+        <div class="mc-media gallery" data-gallery><img class="g-img active" src="assets/focaccia-york.jpg" alt="Focaccia de jamón york, burrata, pesto y aguacate"><img class="g-img" src="assets/focaccia-york2.jpg" alt="Focaccia de jamón york abierta"><button class="g-arrow g-prev" type="button" aria-label="Anterior">‹</button><button class="g-arrow g-next" type="button" aria-label="Siguiente">›</button><div class="g-dots"><span class="g-dot active"></span><span class="g-dot"></span></div></div>
+        <div class="mc-body"><h4>Focaccia de jamón york</h4><p>Con burrata, pesto y aguacate.</p></div>
+      </div>
+      <div class="menu-card">
+        <div class="mc-media gallery" data-gallery><img class="g-img active" src="assets/focaccia-serrano.jpg" alt="Focaccia de jamón serrano, burrata, tomate seco y rúcula"><img class="g-img" src="assets/focaccia-serrano2.jpg" alt="Focaccia de jamón serrano abierta"><button class="g-arrow g-prev" type="button" aria-label="Anterior">‹</button><button class="g-arrow g-next" type="button" aria-label="Siguiente">›</button><div class="g-dots"><span class="g-dot active"></span><span class="g-dot"></span></div></div>
+        <div class="mc-body"><h4>Focaccia de jamón serrano</h4><p>Con burrata, tomate seco y rúcula.</p></div>
+      </div>
     </div>
 
     <!-- ===== ACOMPAÑAMIENTO ===== -->
     <div class="subcat reveal" id="acompanamientos"><h3>Acompañamiento</h3></div>
     <div class="menu-grid reveal">
+      <div class="menu-card">
+        <div class="mc-media"><img src="assets/rebollones.jpg" alt="Rebollones con jamón"></div>
+        <div class="mc-body"><h4>Rebollones con jamón</h4></div>
+      </div>
       <div class="menu-card">
         <div class="mc-media"><img src="assets/patatas-horno.jpg" alt="Patatas al horno con huevo y jamón"></div>
         <div class="mc-body"><h4>Patatas al horno</h4><p>Con huevo y jamón.</p></div>
@@ -862,6 +892,14 @@
     <!-- ===== POSTRES ===== -->
     <div class="subcat reveal" id="postres"><h3>Postres</h3></div>
     <div class="menu-grid reveal">
+      <div class="menu-card">
+        <div class="mc-media"><img src="assets/tarta-queso.jpg" alt="Tarta de queso"></div>
+        <div class="mc-body"><h4>Tarta de queso</h4><p>Con pajita.</p><button class="recipe-btn" type="button" aria-expanded="false">🍳 Ver receta</button><div class="recipe-txt" hidden>30 min a 180º y grill a tope 3-5 min.</div></div>
+      </div>
+      <div class="menu-card">
+        <div class="mc-media"><img src="assets/coca-lola.jpg" alt="Coca de Lola"></div>
+        <div class="mc-body"><h4>Coca de Lola</h4><button class="recipe-btn" type="button" aria-expanded="false">🍳 Ver receta</button><div class="recipe-txt" hidden>1 yogur, 3 huevos, 1 medida de aceite de girasol, 2 de azúcar y 3 de harina.<br><em>La medida es el yogur.</em></div></div>
+      </div>
       <div class="menu-card">
         <div class="mc-body"><h4>Yogur de cabra</h4><p>Natural o de coco.</p></div>
       </div>
@@ -1066,6 +1104,14 @@
     if (prev) prev.addEventListener('click', e => { e.stopPropagation(); show(i-1); });
     dots.forEach((d,k) => d.addEventListener('click', e => { e.stopPropagation(); show(k); }));
   });
+
+  // Recetas desplegables
+  document.querySelectorAll('.recipe-btn').forEach(b => b.addEventListener('click', e => {
+    e.stopPropagation();
+    const t = b.nextElementSibling, open = t.hidden;
+    t.hidden = !open; b.setAttribute('aria-expanded', open);
+    b.textContent = open ? '🍳 Ocultar receta' : '🍳 Ver receta';
+  }));
 
   // La catadora se asoma 3 segundos al entrar la sección
   const historiaFoto = document.querySelector('.historia-foto');
